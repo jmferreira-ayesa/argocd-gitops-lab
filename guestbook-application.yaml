@@ -9,7 +9,7 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/argoproj/argocd-example-apps.git
+    repoURL: https://github.com/jmferreira-ayesa/argocd-gitops-lab.git
     targetRevision: HEAD
     path: guestbook
 
